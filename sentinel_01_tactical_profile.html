@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a0b">
+<title>SENTINEL-01 | Keshav Chandra Mazumdar</title>
+<style>
+:root{--gold:#d8b45a;--gold2:#f5df9a;--muted:#b8ad91;--ink:#090a0b;--panel:#111315;--line:rgba(216,180,90,.32)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#353020 0,#111211 38%,#080909 78%);color:#eee9dc;font-family:Georgia,"Times New Roman",serif;letter-spacing:.02em}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+.topline{height:5px;background:linear-gradient(90deg,#5c4315,#f5df9a,#9b742b,#f5df9a,#5c4315)}
+header{padding:26px 0 18px;border-bottom:1px solid var(--line)}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--gold2);font:600 11px/1.5 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.brand .classification{border:1px solid var(--line);padding:7px 11px;color:#d7c18b}
+.hero{text-align:center;padding:76px 0 52px;position:relative}
+.eyebrow{color:var(--gold);font:600 11px Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase}
+.insignia{width:76px;height:76px;margin:0 auto 24px;border:1px solid var(--gold);transform:rotate(45deg);display:grid;place-items:center;box-shadow:0 0 30px rgba(216,180,90,.12),inset 0 0 20px rgba(216,180,90,.08)}
+.insignia span{transform:rotate(-45deg);font-size:31px;color:var(--gold2)}
+h1{font-size:clamp(38px,7vw,76px);line-height:.98;margin:0;color:var(--gold2);letter-spacing:.09em;text-shadow:0 2px 0 #76551b,0 5px 22px rgba(0,0,0,.9)}
+.name{margin:20px 0 9px;font:600 clamp(16px,2.8vw,23px) Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.role{color:#c9b987;font:12px/1.8 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.rule{width:170px;height:1px;margin:28px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.intro{max-width:760px;margin:0 auto;color:#c9c4b6;font-size:16px;line-height:1.8}
+.section{padding:35px 0 55px}
+.section-head{text-align:center;margin-bottom:28px}
+.section-head h2{color:var(--gold2);font-size:22px;letter-spacing:.16em;text-transform:uppercase;margin:10px 0}
+.section-head p{color:#aaa18d;font:12px Arial,sans-serif;letter-spacing:.08em}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.tab{position:relative;display:flex;gap:15px;align-items:center;min-height:112px;padding:20px 22px;text-decoration:none;background:linear-gradient(135deg,#242117,#111211 55%,#1c1911);border:1px solid #8c6b2e;box-shadow:inset 0 1px 0 rgba(255,239,180,.18),0 10px 25px rgba(0,0,0,.32);transition:transform .2s,border-color .2s,box-shadow .2s;overflow:hidden}
+.tab:before{content:"";position:absolute;inset:4px;border:1px solid rgba(216,180,90,.14);pointer-events:none}
+.tab:after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,239,180,.09),transparent);transform:skewX(-20deg);transition:left .5s}
+.tab:hover{transform:translateY(-3px);border-color:var(--gold2);box-shadow:0 12px 32px rgba(0,0,0,.5),0 0 18px rgba(216,180,90,.13)}
+.tab:hover:after{left:130%}
+.num{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold2);font:13px Arial,sans-serif}
+.tabcopy{min-width:0}.tabtitle{display:block;color:var(--gold2);font:600 14px/1.4 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.tabdesc{display:block;color:#aaa18d;font:12px/1.6 Arial,sans-serif;margin-top:6px}
+.arrow{margin-left:auto;color:var(--gold);font-size:21px}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.fact{padding:19px 15px;border-top:1px solid var(--line);border-bottom:1px solid rgba(216,180,90,.12);background:rgba(255,255,255,.018);text-align:center}
+.fact strong{display:block;color:var(--gold2);font:600 12px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.fact span{font:12px/1.6 Arial,sans-serif;color:#aaa18d}
+.statement{max-width:850px;margin:42px auto 0;padding:25px 28px;border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(216,180,90,.08),transparent);color:#d0c8b6;font-size:15px;line-height:1.8}
+.statement b{color:var(--gold2);font-weight:normal}
+footer{border-top:1px solid var(--line);padding:25px 0 34px;text-align:center;color:#8f8775;font:10px/1.8 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+footer .gold{color:var(--gold)}
+@media(max-width:680px){.tabs{grid-template-columns:1fr}.hero{padding:60px 0 40px}.profile-grid{grid-template-columns:1fr}.brand{font-size:9px}.tab{min-height:100px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap brand"><span>Strategic Intelligence • Warfare Systems</span><span class="classification">Professional Dossier</span></div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="insignia"><span>✦</span></div>
+  <div class="eyebrow">Personal Strategic Profile / 01</div>
+  <h1>SENTINEL–01</h1>
+  <div class="name">Keshav Chandra Mazumdar</div>
+  <div class="role">The Strategic Intelligence Architect</div>
+  <div class="rule"></div>
+  <p class="intro">Warfare Systems Designer · Intelligence Instructor · Combat &amp; Strategic Adviser<br>
+  A professional portfolio focused on intelligence-led thinking, force protection, counterintelligence education and the design of integrated security systems.</p>
+</section>
+
+<section class="section" id="portfolio">
+  <div class="section-head">
+    <div class="eyebrow">Access the portfolio</div>
+    <h2>Command Dossier Index</h2>
+    <p>Four dedicated records • Select a gold-embossed tab to enter</p>
+  </div>
+  <nav class="tabs" aria-label="Portfolio links">
+    <a class="tab" href="https://atabford.github.io/maz/" target="_blank" rel="noopener noreferrer">
+      <span class="num">01</span><span class="tabcopy"><span class="tabtitle">Strategic Command Profile</span><span class="tabdesc">Warfare systems · International appointments · Professional portfolio</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="tab" href="https://armykm63-cmd.github.io/km/" target="_blank" rel="noopener noreferrer">
+      <span class="num">02</span><span class="tabcopy"><span class="tabtitle">Memoir of Honour</span><span class="tabdesc">Commemorative citation · Recognition · Service tribute</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="tab" href="https://atabford.github.io/warlibrary/" target="_blank" rel="noopener noreferrer">
+      <span class="num">03</span><span class="tabcopy"><span class="tabtitle">Global War Library</span><span class="tabdesc">Military knowledge repository · Research · Study resources</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="tab" href="https://sandipanbos.github.io/army/" target="_blank" rel="noopener noreferrer">
+      <span class="num">04</span><span class="tabcopy"><span class="tabtitle">Saviour of Forces — Service Record</span><span class="tabdesc">Commemorative dossier · Force protection legacy · Personal tribute</span></span><span class="arrow">↗</span>
+    </a>
+  </nav>
+
+  <div class="profile-grid">
+    <div class="fact"><strong>Core Domain</strong><span>Intelligence-led warfare &amp; strategic security</span></div>
+    <div class="fact"><strong>Professional Focus</strong><span>Force protection · Counterintelligence · Instruction</span></div>
+    <div class="fact"><strong>Knowledge Work</strong><span>Doctrine · Field manuals · Research &amp; education</span></div>
+  </div>
+  <div class="statement"><b>Operating principle</b><br>“Intelligence is not merely information. Properly understood and responsibly applied, it is a force multiplier for judgement, preparedness and the protection of people.”</div>
+</section>
+</main>
+<footer><div class="wrap"><span class="gold">SENTINEL–01</span> &nbsp;|&nbsp; Keshav Chandra Mazumdar<br>Professional profile and public portfolio index · Sensitive operational information is not displayed</div></footer>
+</body>
+</html>
